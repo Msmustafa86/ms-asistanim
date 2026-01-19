@@ -1,0 +1,8 @@
+{
+  "name": "MS Asistanım",
+  "description": "Profesyonel brokerlar için kontrat takibi, otomatik komisyon hesaplama, borç takibi ve veri analizi uygulaması.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
